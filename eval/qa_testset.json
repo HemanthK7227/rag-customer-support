@@ -1,0 +1,27 @@
+[
+  {
+    "question": "How long do refunds take to process?",
+    "must_include_any": ["5-7 business days", "5 to 7 business days"],
+    "must_not_escalate": true
+  },
+  {
+    "question": "Can I get a refund after 60 days?",
+    "must_include_any": ["30 days"],
+    "must_not_escalate": true
+  },
+  {
+    "question": "Do you ship to Germany?",
+    "must_include_any": ["do not currently ship internationally", "not ship internationally"],
+    "must_not_escalate": true
+  },
+  {
+    "question": "How much does it cost to cancel my subscription early?",
+    "must_include_any": ["no cancellation fees", "no cancellation fee"],
+    "must_not_escalate": true
+  },
+  {
+    "question": "What's your policy on replacing a lost pet iguana?",
+    "must_include_any": [],
+    "must_not_escalate": false
+  }
+]
